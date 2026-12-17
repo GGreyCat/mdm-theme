@@ -1,0 +1,72 @@
+name = "Windows_10"
+icons = "color"
+
+[controls]
+field-focus = "border"
+check = "square"
+button = "fluent"
+progress = "blocks"
+scroll = "classic"
+focus = "dotted"
+caption = "system"
+
+[sizes]
+radius = 0
+"radius.button" = 0
+"radius.check" = 0
+"radius.flyout" = 0
+"radius.menu-item" = 0
+"radius.popup" = 0
+"radius.egui" = 0
+border = 1
+"focus-line" = 1
+"list.row" = 22
+"list.header" = 24
+
+[seeds.light]
+background = "#f0f0f0"
+surface = "#ffffff"
+header = "#f0f0f0"
+text = "#000000"
+accent = "#1a73e8"
+selection = "#cce8ff"
+
+[seeds.dark]
+background = "#2b2b2b"
+surface = "#1e1e1e"
+header = "#2b2b2b"
+text = "#ffffff"
+accent = "#4da3ff"
+selection = "#304b6b"
+
+[light]
+"menubar" = "#f0f0f0"
+"menubar.line" = "#d0d0d0"
+"menu.hot" = "#cce8ff"
+"button.hot" = "#cce8ff"
+"button.border" = "#b0b0b0"
+"toolbar.hot" = "#e5f1fb"
+"toolbar.hot.border" = "#a0a0a0"
+"header.sep" = "#dcdcdc"
+"list.grid" = "#f5f5f5"
+"header.line" = "#d0d0d0"
+"scroll.track" = "#f0f0f0"
+"scroll.thumb" = "#cdcdcd"
+"scroll.thumb.hot" = "#a8a8a8"
+"caption.text" = "#000000"
+
+[dark]
+"menubar" = "#2b2b2b"
+"menubar.line" = "#444444"
+"menu.hot" = "#3a3a3a"
+"button.hot" = "#3a3a3a"
+"button.border" = "#555555"
+"toolbar.hot" = "#333333"
+"toolbar.hot.border" = "#555555"
+"header.sep" = "#3a3a3a"
+"list.grid" = "#333333"
+"header.line" = "#444444"
+"scroll.track" = "#222222"
+"scroll.thumb" = "#555555"
+"scroll.thumb.hot" = "#777777"
+"caption.text" = "#ffffff"
